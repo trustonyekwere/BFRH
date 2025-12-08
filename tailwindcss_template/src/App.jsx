@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
-import { Sun, Moon, Rabbit, Monitor, PencilRuler, Menu } from 'lucide-react';
+import { Sun, Moon, Rabbit, Monitor, PencilRuler, Donut, Banana, Hamburger, Bird } from 'lucide-react';
 
 export default function App() {
   // --- Theme state (safe init) ---
@@ -190,6 +190,89 @@ export default function App() {
             >
               <button className="p-2 rounded">
                 <Rabbit className="text-indigo-600 dark:text-indigo-300" strokeWidth={1} size={60} />
+              </button>
+              <h3 className="text-3xl font-bold mb-2 text-indigo-600 dark:text-indigo-300">Fast</h3>
+              <p className="text-gray-600 dark:text-gray-300">Lightning-fast load times and optimized performance.</p>
+            </div>
+
+            <div
+              className="p-6 bg-gray-300 dark:bg-gray-700 rounded-xl shadow-sm text-center py-10 hover:bg-sky-300 dark:hover:bg-sky-600 transition"
+              data-aos="zoom-in"
+              data-aos-delay="150"
+            >
+              <button className="p-2 rounded">
+                <Monitor className="text-indigo-600 dark:text-indigo-300" strokeWidth={1} size={60} />
+              </button>
+              <h3 className="text-3xl font-bold mb-2 text-indigo-600 dark:text-indigo-300">Responsive</h3>
+              <p className="text-gray-600 dark:text-gray-300">Fully responsive layout on all screen sizes.</p>
+            </div>
+
+            <div
+              className="p-6 bg-gray-300 dark:bg-gray-700 rounded-xl shadow-sm text-center py-10 hover:bg-sky-300 dark:hover:bg-sky-600 transition"
+              data-aos="zoom-in"
+              data-aos-delay="150"
+            >
+              <button className="p-2 rounded">
+                <PencilRuler className="text-indigo-600 dark:text-indigo-300" strokeWidth={1} size={60} />
+              </button>
+              <h3 className="text-3xl font-bold mb-2 text-indigo-600 dark:text-indigo-300">Customizable</h3>
+              <p className="text-gray-600 dark:text-gray-300">Easily edit and reuse any component in your projects.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      {/* FEATURES */}
+      <section id="features" className="py-20" data-aos="fade-up" data-aos-delay="100">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-center mb-12">SNACKS</h2>
+
+          <div className="grid md:grid-cols-3 sm:grid-cols-2 gap-10">
+            <div
+              className="p-6 bg-gray-300 dark:bg-gray-700 rounded-xl shadow-sm text-center py-10 hover:bg-sky-300 dark:hover:bg-sky-600 transition"
+              data-aos="zoom-in"
+              data-aos-delay="150"
+            >
+              <button className="p-2 rounded">
+                <Donut className="text-indigo-600 dark:text-indigo-300" strokeWidth={1} size={90} />
+              </button>
+              <h3 className="text-3xl font-bold mb-2 text-indigo-600 dark:text-indigo-300">Donut</h3>
+              <p className="text-gray-600 dark:text-gray-300">Tasty Yummy Snack.</p>
+            </div>
+
+            <div
+              className="p-6 bg-gray-300 dark:bg-gray-700 rounded-xl shadow-sm text-center py-10 hover:bg-sky-300 dark:hover:bg-sky-600 transition"
+              data-aos="zoom-in"
+              data-aos-delay="150"
+            >
+              <button className="p-2 rounded">
+                <Banana className="text-indigo-600 dark:text-indigo-300" strokeWidth={1} size={90} />
+              </button>
+              <h3 className="text-3xl font-bold mb-2 text-indigo-600 dark:text-indigo-300">Banana</h3>
+              <p className="text-gray-600 dark:text-gray-300">My Favorite Fruit.</p>
+            </div>
+
+            <div
+              className="p-6 bg-gray-300 dark:bg-gray-700 rounded-xl shadow-sm text-center py-10 hover:bg-sky-300 dark:hover:bg-sky-600 transition"
+              data-aos="zoom-in"
+              data-aos-delay="150"
+            >
+              <button className="p-2 rounded">
+                <Hamburger className="text-indigo-600 dark:text-indigo-300" strokeWidth={1} size={90} />
+              </button>
+              <h3 className="text-3xl font-bold mb-2 text-indigo-600 dark:text-indigo-300">Burger</h3>
+              <p className="text-gray-600 dark:text-gray-300">Fast Food, Tasty Meal.</p>
+            </div>
+
+            {/* duplicate cards (kept for layout) */}
+            <div
+              className="p-6 bg-gray-300 dark:bg-gray-700 rounded-xl shadow-sm text-center py-10 hover:bg-sky-300 dark:hover:bg-sky-600 transition"
+              data-aos="zoom-in"
+              data-aos-delay="150"
+            >
+              <button className="p-2 rounded">
+                <Bird className="text-indigo-600 dark:text-indigo-300" strokeWidth={1} size={60} />
               </button>
               <h3 className="text-3xl font-bold mb-2 text-indigo-600 dark:text-indigo-300">Fast</h3>
               <p className="text-gray-600 dark:text-gray-300">Lightning-fast load times and optimized performance.</p>
